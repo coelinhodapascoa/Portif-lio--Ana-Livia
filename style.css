@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+body{
+    font-family: "JetBrains Mono", monospace;
+}
+
+:root{
+    --cor-principal: #e0d4a3;
+    --cor-secundaria: #645a5a;
+    --cor-destaque:#7f1111;
+}
+
+h1, h2, h5{
+    color: white;
+    font-weight: 700;
+}
+
+footer a{
+    color: var(--cor-principal);
+    
+}
+
+footer a:hover{
+    color: var(--cor-destaque);
+
+
+#divisoria para o html
+}
